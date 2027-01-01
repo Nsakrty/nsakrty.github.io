@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nsakrty — 天文爱好者 / 开发者 / 星球阁前阁主</title>
+<meta name="description" content="Nsakrty（Sannako☆）的个人网站：天文、代码与星球圈，一个人的九年。">
+<meta name="author" content="Nsakrty">
+<meta name="theme-color" content="#05070e">
+<link rel="canonical" href="https://nsak.srpn.top/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nsakrty">
+<meta property="og:title" content="Nsakrty — 天文爱好者 / 开发者 / 星球阁前阁主">
+<meta property="og:description" content="天文、代码与星球圈，一个人的九年。">
+<meta property="og:url" content="https://nsak.srpn.top/">
+<meta property="og:image" content="https://nsak.srpn.top/img/avatar.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Nsakrty",
+  "alternateName": ["Sannako", "地月系·SRPN", "nsak"],
+  "url": "https://nsak.srpn.top/",
+  "image": "https://nsak.srpn.top/img/avatar.png",
+  "description": "天文爱好者、开发者，星球阁前阁主与官网站长。",
+  "knowsAbout": ["JavaScript", "C++", "Python", "天文", "SpaceEngine"],
+  "sameAs": [
+    "https://github.com/Nsakrty",
+    "https://space.bilibili.com/272688023"
+  ]
+}
+</script>
+</head>
+<body>
+
+<canvas id="starfield" aria-hidden="true"></canvas>
+
+<a class="skip-link" href="#about">跳到正文</a>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#hero">
+      <img class="brand-avatar" src="img/avatar-96.png" alt="Nsakrty 的头像" width="30" height="30">
+      <span class="brand-name">Nsakrty</span>
+    </a>
+    <nav class="nav-links" aria-label="主导航">
+      <a href="#about">关于</a>
+      <a href="#works">作品</a>
+      <a href="#writing">写作</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="hero">
+    <div class="avatar-ring" data-reveal>
+      <span class="ring" aria-hidden="true"></span>
+      <img src="img/avatar.png" alt="Nsakrty 的头像" width="160" height="160">
+    </div>
+
+    <h1 data-reveal>Nsakrty</h1>
+    <p class="alias" data-reveal>Sannako☆ · 地月系 · SRPN</p>
+    <p class="lede" data-reveal>
+      普普通通的博主，广西百色的高三生。<br>
+      写代码、做视频、看星星，顺手把一个组织管了几年。
+    </p>
+
+    <div class="stats" data-reveal>
+      <div class="stat">
+        <div class="stat-num" data-count="21.3" data-decimals="1" data-suffix="w">21.3w</div>
+        <div class="stat-label">抖音最高粉丝</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" data-count="341.5" data-decimals="1" data-suffix="w">341.5w</div>
+        <div class="stat-label">累计点赞</div>
+      </div>
+    </div>
+
+    <div class="hero-actions" data-reveal>
+      <a class="btn btn-primary" href="#works">看看作品</a>
+      <a class="btn btn-ghost" href="#about">我是谁？</a>
+      <a class="btn btn-ghost" href="https://github.com/Nsakrty" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section">
+    <div class="section-head" data-reveal>
+      <span class="kicker">关于</span>
+      <h2>我是谁？</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-body" data-reveal>
+        <p>
+          网名 Nsakrty，也写作 Sannako☆。2017 年把昵称改成「天文爱好者_AK」，
+          从那时候起天文就成了我的坐标系。后来它长成了一个叫
+          <strong>星球阁</strong> 的组织，最多的时候两百多人、总粉丝将近四百万——
+          我在里面做了几年阁主，官网、条例、投稿审核基本也是我写的。
+        </p>
+        <p>
+          再往后发现，把乱的东西整理成结构比看星星还上头：
+          一百余万字的社群档案、一套用了四年的试卷生成器、一条拿 AI 跑起来的内容流水线。
+          JavaScript 起家，现在也写 C++ 和 Python。AI 用得挺凶，但最后一下还是自己来。
+        </p>
+
+        <ul class="about-list">
+          <li>星球阁前阁主和其网站的作者，星球阁试卷生成器开发者，SRPG 室长（？</li>
+          <li>星球阁 logo 创作者之一</li>
+          <li>一名普普通通的星球视频创作者，后转型为数学视频创作者(?。</li>
+          <li>《星球阁存档计划（SRAP）》的创建者，一百余万字，一直在补</li>
+        </ul>
+      </div>
+
+      <aside class="about-side" data-reveal>
+        <h3>技术栈</h3>
+        <ul class="tag-list">
+          <li>JavaScript</li>
+          <li>C++</li>
+          <li>Python</li>
+          <li>HTML / CSS</li>
+          <li>iOS 快捷指令</li>
+          <li>Canvas</li>
+          <li>Markdown</li>
+        </ul>
+
+        <h3 class="mt">兴趣</h3>
+        <ul class="tag-list tag-list--soft">
+          <li>天文观测</li>
+          <li>SpaceEngine</li>
+          <li>铁路</li>
+          <li>业余无线电</li>
+          <li>双拼打字</li>
+          <li>音游</li>
+          <li>二次元</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============ WORKS ============ -->
+  <section id="works" class="section">
+    <div class="section-head" data-reveal>
+      <span class="kicker">作品</span>
+      <h2>一些作品</h2>
+      <p class="section-desc">有的还在用，有的只是当时想试试。</p>
+    </div>
+
+    <div class="card-grid">
+
+      <a class="card" href="https://nsak.srpn.top/PlanetGenerator2/" target="_blank" rel="noopener" data-reveal>
+        <div class="card-top"><span class="card-idx">01</span><span class="card-tag">Canvas / Web</span></div>
+        <h3>PlanetGenerator2<span class="card-cn">行星生成器</span></h3>
+        <p>浏览器里随机生成一颗行星，种子、类型、颜色、半径都能调。2024 年上线，一直在迭代。</p>
+        <span class="card-go">打开 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="card" href="https://oc.srpn.top/srap/" target="_blank" rel="noopener" data-reveal>
+        <div class="card-top"><span class="card-idx">02</span><span class="card-tag">档案工程</span></div>
+        <h3>星球阁存档计划<span class="card-cn">SRAP</span></h3>
+        <p>一百余万字、可检索的社群档案。从一份文档长成一套索引系统。</p>
+        <span class="card-go">打开 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="card" href="https://srpn.top/" target="_blank" rel="noopener" data-reveal>
+        <div class="card-top"><span class="card-idx">03</span><span class="card-tag">站点</span></div>
+        <h3>星球阁官网<span class="card-cn">srpn.top</span></h3>
+        <p>三代迭代过来的组织官网：成员表、历史、条例、代表作品全挂在上面。</p>
+        <span class="card-go">打开 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="card" href="https://oc.srpn.top/" target="_blank" rel="noopener" data-reveal>
+        <div class="card-top"><span class="card-idx">04</span><span class="card-tag">Jekyll / 静态站</span></div>
+        <h3>星球阁非官方文档站<span class="card-cn">oc.srpn.top</span></h3>
+        <p>两百多篇词条与文章的静态站，带自动索引。下面那些文章就住在那里。</p>
+        <span class="card-go">打开 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="card" href="https://shequ.codemao.cn/work/83837024" target="_blank" rel="noopener" data-reveal>
+        <div class="card-top"><span class="card-idx">05</span><span class="card-tag">模拟</span></div>
+        <h3>台风模拟器<span class="card-cn">编程猫</span></h3>
+        <p>在编程猫上做的台风路径与强度模拟，早期练手作品里留存最久的一个。</p>
+        <span class="card-go">打开 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="card" href="https://github.com/Nsakrty/GUMI_SolarWallpaper" target="_blank" rel="noopener" data-reveal>
+        <div class="card-top"><span class="card-idx">06</span><span class="card-tag">C++ / Windows</span></div>
+        <h3>GUMI 太阳高度角壁纸<span class="card-cn">自动换桌面</span></h3>
+        <p>算你所在位置的实时太阳高度角，按角度自动切换桌面的 GUMI 壁纸。</p>
+        <span class="card-go">打开 <i aria-hidden="true">→</i></span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ WRITING ============ -->
+  <section id="writing" class="section">
+    <div class="section-head" data-reveal>
+      <span class="kicker">写作</span>
+      <h2>一些文章</h2>
+      <p class="section-desc">都放在星球阁非官方文档站，这里只挑几篇。</p>
+    </div>
+
+    <div class="write-grid">
+
+      <a class="write" href="https://oc.srpn.top/docs/lunXingQiuQuan.html" target="_blank" rel="noopener" data-reveal>
+        <span class="write-date">星球圈</span>
+        <h3>论星球圈</h3>
+        <p>星球圈是怎么形成的、为什么会变质、成员又做了什么。</p>
+        <span class="card-go">阅读 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="write" href="https://oc.srpn.top/docs/nsakrtyHistory.html" target="_blank" rel="noopener" data-reveal>
+        <span class="write-date">个人史</span>
+        <h3>Nsakrty的历史</h3>
+        <p>从 2018 年加入抖音讲起，粉丝数、爆款和翻车一条条记下来。</p>
+        <span class="card-go">阅读 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="write" href="https://oc.srpn.top/docs/myViewOnSC.html" target="_blank" rel="noopener" data-reveal>
+        <span class="write-date">星球圈</span>
+        <h3>我对目前星球圈的看法</h3>
+        <p>「星球圈」这个叫法是怎么来的，以及它还算干净的那段时间。</p>
+        <span class="card-go">阅读 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="write" href="https://oc.srpn.top/docs/declineReasons.html" target="_blank" rel="noopener" data-reveal>
+        <span class="write-date">星球圈</span>
+        <h3>关于目前星球阁衰落的主要原因</h3>
+        <p>从视频质量、成员构成一路数下来，讲星球阁是怎么衰落的。</p>
+        <span class="card-go">阅读 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="write" href="https://oc.srpn.top/docs/transformAnalyzing.html" target="_blank" rel="noopener" data-reveal>
+        <span class="write-date">星球圈</span>
+        <h3>论转型运动当前所遇到的问题</h3>
+        <p>转型运动做了两年，问题到底出在哪。</p>
+        <span class="card-go">阅读 <i aria-hidden="true">→</i></span>
+      </a>
+
+      <a class="write" href="https://oc.srpn.top/docs/sqrtEstimate.html" target="_blank" rel="noopener" data-reveal>
+        <span class="write-date">数学</span>
+        <h3>算术平方根的快速估算</h3>
+        <p>只用一次一阶近似，怎么把任意数的平方根估到两位小数。</p>
+        <span class="card-go">阅读 <i aria-hidden="true">→</i></span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section">
+    <div class="contact-box" data-reveal>
+      <span class="kicker">联系</span>
+      <h2>联系方式</h2>
+
+      <div class="contact-icons">
+
+        <a class="icon-btn" href="https://github.com/Nsakrty" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          <span>GitHub</span>
+        </a>
+
+        <a class="icon-btn" href="https://space.bilibili.com/272688023" target="_blank" rel="noopener" aria-label="Bilibili" title="Bilibili">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774l-1.174-1.12a1.234 1.234 0 0 1-.373-.906c0-.356.124-.658.373-.907l.027-.027c.267-.249.573-.373.92-.373.347 0 .653.124.92.373L9.653 4.44c.071.071.134.142.187.213h4.267a.836.836 0 0 1 .16-.213l2.853-2.747c.267-.249.573-.373.92-.373.347 0 .662.151.929.4.267.249.391.551.391.907 0 .355-.124.657-.373.906zM5.333 7.24c-.746.018-1.373.276-1.88.773-.506.498-.769 1.13-.786 1.894v7.52c.017.764.28 1.395.786 1.893.507.498 1.134.756 1.88.773h13.334c.746-.017 1.373-.275 1.88-.773.506-.498.769-1.129.786-1.893v-7.52c-.017-.765-.28-1.396-.786-1.894-.507-.497-1.134-.755-1.88-.773zM8 11.107c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c0-.373.129-.689.386-.947.258-.257.574-.386.947-.386zm8 0c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373Z"/></svg>
+          <span>Bilibili</span>
+        </a>
+
+        <a class="icon-btn" href="https://v.douyin.com/27uCak9/" target="_blank" rel="noopener" aria-label="抖音" title="抖音">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+          <span>抖音</span>
+        </a>
+
+        <button class="icon-btn" id="copyEmail" type="button" data-email="Nsakrty@163.com" aria-label="复制邮箱地址" title="点击复制邮箱">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="ico-stroke"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3 7l9 6.4L21 7"/></svg>
+          <span class="copy-label">邮箱</span>
+        </button>
+
+      </div>
+
+      <p class="contact-email">Nsakrty@163.com</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© <span id="year">2027</span> Nsakrty</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
